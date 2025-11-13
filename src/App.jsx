@@ -37,8 +37,8 @@ const App = () => {
               <input type='text' value={password} placeholder='Password' ref={passwordRef} className='bg-white w-full text-xl text-black px-3 px-4 rounded-l outline-none border border-gray-300 border-r-0'></input>
               <button className='bg-blue-500 rounded-r text-xl p-2 active:scale-95 transition' onClick={copyPasswordToClipboard}>copy</button>
             </div>
-            <div className='flex text-orange-500 gap-10'>
-            <div className='flex gap-5 w-70'>
+            <div className='flex gap-5 w-[70%] max-[700px]:flex-col max-[700px]:items-center max-[700px]:justify-center max-[700px]:w-full'>
+            <div className='flex gap-5 w-70 '>
             <input type='range'min={8} max={30} value={length} className='cursor-pointer' onChange={(e)=>{setLength(e.target.value)}} />
             
               <label className=' py-2 text-2xl'>Length : {length}</label>
